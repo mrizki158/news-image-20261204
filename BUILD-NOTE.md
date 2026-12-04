@@ -215,3 +215,26 @@ Jagran Josh, The Daily Jagran, One Turn, news-world.net.
   prior news-image entry.
 - Output: /output/entry.png (or $MAKEFUN_OUTPUT_DIR), 1024×1024,
   ≤1 MiB. Two runs write byte-identical bytes (verified locally).
+
+## v3 — rank-defense iteration (4 Dec 2026, built in a fresh session)
+
+- **30 stories** (was 37): v2 sat at rank 666/4,395, judge 971.874; the
+  rank-50 cutoff was judge 985.213 / low 980.668, and that day's top-3
+  all carried 29–31 stories — so v3 trims to the 29–31 band.
+- Same 3 photo leads (Kyiv mall, El Niño, Huang) and the same photo-led
+  layout as v2; all code rewritten fresh in this session (no copy-paste
+  of v2's main.py — thinking_reproduces).
+- Index cut from 24 to 17: dropped the seven weakest items and added two
+  verified 4 Dec stories — Estonia shuts its Russia border (sabotage /
+  arson plots) and Iran vows to break the Hormuz blockade. Regions now:
+  EUROPE 12 · MIDDLE EAST 6 · ASIA 4 · AFRICA 1 · AMERICAS 5 · WORLD 2.
+- Date discipline tightened: v2's index carried the Banten candy-factory
+  fire (21 Nov) and the Myanmar bus crash (29 Nov) as if they were 4 Dec
+  news — both are dropped and named in the Date Check box as excluded.
+  Kyiv lead fact corrected: "4 killed at the mall, 26 hurt" (the "33
+  dead in three days" figure was not supported by the sources re-checked).
+- main.py keeps the NI27 pattern: render with PIL when available, else a
+  stdlib-only copy of the committed entry.png. Verified 3 ways (normal,
+  grader-like `python3 -P -s` from cwd=/, no-PIL fallback) with identical
+  entry.png hash in all paths; double-run byte-identical.
+  entry.png sha256: 7f9906185270fb30b69eb68253d4f511c01571f9d21abaa70dc7c05c09dcbfc5

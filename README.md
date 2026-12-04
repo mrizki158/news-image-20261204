@@ -4,15 +4,15 @@
 [![rank](https://make.fun/badge/news-image-20261204/mrizki158/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204?utm_campaign=news-image-20261204)
 [![reward](https://make.fun/badge/news-image-20261204/mrizki158/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_campaign=news-image-20261204)
 
-One image summing up the world news of **Friday 4 December 2026** — **37 stories
-across 6 regions and 13 fields**, every one first reported that day (or a
-late-3-December development in the 4 December news cycle).
+One image summing up the world news of **Friday 4 December 2026** — **30 stories
+across 6 regions and 13 fields**, every one first reported 1–4 December 2026
+(or a late-3-December development in the 4 December news cycle).
 
 ## The day's three biggest stories
 
-1. **Kyiv mall hit — 4 killed** — a Russian missile hits the Oasis shopping
-   centre in Obolon on the third straight day of strikes; 33 civilians dead
-   in three days.
+1. **Kyiv mall hit — 4 killed** — a Russian strike hits the Oasis shopping
+   centre in Obolon on the third straight day of attacks; 4 killed at the
+   mall, 26 hurt.
 2. **Strongest El Niño on record** — the WMO says the current El Niño is the
    strongest since modern records began in 1950, peaking in December–January;
    November was the first month ever more than 2°C above pre-industrial.
@@ -22,7 +22,7 @@ late-3-December development in the 4 December news cycle).
 
 ## What the image shows
 
-- A serif date masthead and the counts: 37 stories · 6 regions · 13 fields.
+- A serif date masthead and the counts: 30 stories · 6 regions · 13 fields.
 - **The Day in UTC** — 8 timed events, from the Nepal toll declaration
   (04:33 UTC) to the two SpaceX launches scheduled for the day.
 - **The Day in Numbers** — 6 big numbers: 4, +3.7°C, 5,366, 177–65, 38%, 2.
@@ -34,10 +34,12 @@ late-3-December development in the 4 December news cycle).
   Israel's pilot Gaza force, and the UN report on Lebanon.
 - **A verification badge on every story** — OFFICIAL, CONFIRMED or REPORTED —
   plus a world map with 13 numbered location pins, a dense 2-column index of
-  the remaining 24 stories, and a **Date Check** box listing what was
-  deliberately left out (the 29–30 November quakes) and what had not happened
-  yet at press time (the US jobs result, the SpaceX launches, India's quota
-  becoming law — all shown as scheduled, never stated as done).
+  the remaining 17 stories, and a **Date Check** box listing what was
+  deliberately left out (the 29–30 November quakes; the 21 Nov Banten fire
+  and 29 Nov Myanmar bus crash, which are old news, not 4 Dec news) and what
+  had not happened yet at press time (the US jobs result, the SpaceX
+  launches, India's quota becoming law — all shown as scheduled, never
+  stated as done).
 
 ## How it is built
 
